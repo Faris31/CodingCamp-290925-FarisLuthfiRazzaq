@@ -1,0 +1,12 @@
+body {
+  justify-items: center;
+  height: 100vh;
+  align-content: center;
+  background-color: #736edbff;
+}
+
+/* button::hover {
+  opacity: 0.8;
+  cursor: pointer;
+  background
+} */

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Faris Luthfi Razzaq</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <div class="p-3 rounded-lg shadow-lg max-w mx-auto">
+        <header>
+            <h1 class="mb-[20px] text-3xl font-bold text-center">Fars Todo App</h1>
+        </header>
+
+        <!-- maincontent -->
+        <main>
+            <!-- form todo -->
+            <section>
+                <form class="flex gap-2 items-center">
+                    <input type="text" id="todoInput" class="border rounded p-[8px] flex-1"
+                        placeholder="Add your new todo" />
+                    <input type="date" id="dateInput" class="border rounded p-[8px] flex-1" placeholder="hh/bb/tttt" />
+                    <button type="submit" onclick="addTodo(event)"
+                        class="bg-blue-500 text-white rounded p-[8px] text-xl font-bold ml-auto">+</button>
+                </form>
+            </section>
+
+            <!-- action button -->
+            <section class="mt-[20px] flex justify-between items-center">
+                <!-- ...existing code... -->
+                <input type="text" id="filterInput" class="border rounded mr-2 p-[8px]" placeholder="Filter todo..." />
+                <button class="bg-green-500 text-white rounded p-[8px] me-auto" onclick="filterTodo()">
+                    <!-- SVG Search Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    Filter</button>
+                <!-- ...existing codeX... -->
+                <button class="bg-red-500 text-white rounded p-[8px]">Delete All</button>
+            </section>
+
+            <!-- list todo -->
+            <section>
+                <ul id="todoList" class="mt-[20px]">
+                    <p class="text-center" id="noTodoMessage">No todo</p>
+                </ul>
+            </section>
+
+
+        </main>
+    </div>
+    <!-- header -->
+
+
+    <!-- footer -->
+    <footer>
+        <p>&copy; 2025 Faris Luthfi Razzaq Todo App</p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
